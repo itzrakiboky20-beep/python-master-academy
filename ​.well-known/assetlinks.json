@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.pythonacademy.app",
-        "sha256_cert_fingerprints": ["41:77:71:FA:CA:09:D2:DD:E6:63:0F:27:4C:58:94:8A:D7:87:98:09:CA:C2:CE:6A:F3:0D:DC:07:CC:3B:24:E7"]
-      }
-    }]
