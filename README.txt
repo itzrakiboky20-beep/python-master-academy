@@ -1,0 +1,1 @@
+Python Master Academy — PWA with in-app Python runner. Uses Pyodide 0.27.7 (Python compiled to WebAssembly). First run needs internet; runtime files may be cached for later offline attempts. Run once online, then test offline. Not all CPython packages and OS-level features are supported.
