@@ -1,0 +1,62 @@
+[
+  {
+    "num": "০১",
+    "title": "Foundation — ভিত্তি",
+    "desc": "কম্পিউটার ও প্রোগ্রামিং পরিচিতি, Python কী, ইনস্টলেশন, Syntax, Variables, Data Types, Input/Output, Operators, Conditions, Loops।"
+  },
+  {
+    "num": "০২",
+    "title": "Core Python — মূল বিষয়",
+    "desc": "String, List, Tuple, Set, Dictionary, Methods, Functions, Scope ও Built-in Functions।"
+  },
+  {
+    "num": "০৩",
+    "title": "Logic & Problem Solving",
+    "desc": "অ্যালগরিদম, ধাপে চিন্তা, Flowchart, সমস্যা ভাঙা, অনুশীলনী।"
+  },
+  {
+    "num": "০৪",
+    "title": "Intermediate Python",
+    "desc": "Recursion, Lambda, Comprehension, Modules, Packages, Exception Handling।"
+  },
+  {
+    "num": "০৫",
+    "title": "Object-Oriented Programming",
+    "desc": "Class, Object, Constructor, Inheritance, Encapsulation, Polymorphism, Abstraction।"
+  },
+  {
+    "num": "০৬",
+    "title": "Advanced Python",
+    "desc": "Iterator, Generator, Decorator, Closure, Context Manager, Type Hints।"
+  },
+  {
+    "num": "০৭",
+    "title": "Files & Databases",
+    "desc": "File Handling, JSON, CSV, SQLite, SQL, Database Design।"
+  },
+  {
+    "num": "০৮",
+    "title": "Professional Tools",
+    "desc": "Git, GitHub, Virtual Environment, pip, Testing, Debugging, Clean Code।"
+  },
+  {
+    "num": "০৯",
+    "title": "Web & Backend",
+    "desc": "HTTP, API, Flask, Django, FastAPI, Authentication, Deployment।"
+  },
+  {
+    "num": "১০",
+    "title": "Automation",
+    "desc": "ফাইল, ডেটা, ওয়েব ও দৈনন্দিন কাজ স্বয়ংক্রিয় করা।"
+  },
+  {
+    "num": "১১",
+    "title": "Specialization",
+    "desc": "Data Science, Machine Learning, AI, Cybersecurity ও Game Development-এর পথ।"
+  },
+  {
+    "num": "১২",
+    "title": "Software Engineering",
+    "desc": "Architecture, Async, Concurrency, Performance, Design Patterns, Production Projects।"
+  }
+]
