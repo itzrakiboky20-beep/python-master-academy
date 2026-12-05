@@ -1,0 +1,20 @@
+{
+  "name": "Python Master Academy",
+  "short_name": "PMA",
+  "description": "শূন্য থেকে এক্সপার্ট — বাংলায় পাইথন শেখার সম্পূর্ণ প্ল্যাটফর্ম",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FAFAF7",
+  "theme_color": "#1B3B2F",
+  "lang": "bn",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
