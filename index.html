@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Python Master Academy</title>
+<meta name="description" content="শূন্য থেকে এক্সপার্ট — বাংলায় পাইথন শেখার সম্পূর্ণ প্ল্যাটফর্ম">
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#1B3B2F">
+<script>
+  /*
+    Cross-origin isolation বুটস্ট্র্যাপ।
+    GitHub Pages নিজে থেকে COOP/COEP হেডার পাঠাতে পারে না, কিন্তু কোড ল্যাবে
+    আসল input() আর সাথে সাথে "থামাও" কাজ করাতে SharedArrayBuffer লাগে, যেটার
+    জন্য এই হেডার দরকার। sw.js সার্ভিস ওয়ার্কার এই হেডার বসিয়ে দেয়, কিন্তু
+    প্রথমবার কাজ করতে একটা রিলোড লাগে — এই স্ক্রিপ্টটা সেটা নিজে থেকেই করে দেয়,
+    মাত্র একবার।
+  */
+  (async () => {
+    if (!('serviceWorker' in navigator)) return;
+    try { await navigator.serviceWorker.register('./sw.js'); } catch (e) { return; }
+    if (window.crossOriginIsolated) return;
+    if (sessionStorage.getItem('pma-coi-reloaded')) return;
+    sessionStorage.setItem('pma-coi-reloaded', '1');
+    if (navigator.serviceWorker.controller) {
+      location.reload();
+    } else {
+      navigator.serviceWorker.addEventListener('controllerchange', () => location.reload());
+    }
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<div id="app">
+  <div class="topbar">
+    <button id="back-btn" class="back-btn" aria-label="পেছনে যান">←</button>
+    <div id="topbar-title" class="brand">Python Master Academy</div>
+    <div id="progress-chip" class="progress-chip">0/6 চ্যাপ্টার</div>
+  </div>
+
+  <main id="main"></main>
+
+  <nav class="bottomnav">
+    <button type="button" data-view="home"><span class="ic">🏠</span>হোম</button>
+    <button type="button" data-view="progress"><span class="ic">📊</span>অগ্রগতি</button>
+  </nav>
+</div>
+
+<script src="./js/db.js"></script>
+<script src="./js/lessons.js"></script>
+<script src="./js/exam.js"></script>
+<script src="./js/editor.js"></script>
+<script src="./js/app.js"></script>
+</body>
+</html>
